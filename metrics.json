@@ -1,0 +1,109 @@
+{
+  "target": "MCQ010: ever told by a health professional that participant has asthma (1=yes, 2=no)",
+  "rows_used": 8716,
+  "features": [
+    "RIDAGEYR",
+    "RIAGENDR",
+    "LBXBPB",
+    "LBXBCD",
+    "LBXTHG",
+    "LBXBMN",
+    "LBXBSE"
+  ],
+  "threshold_selected_on_training_oof_only": 0.4612850498495596,
+  "training_oof_best_f1": 0.32120910144618375,
+  "test_default_threshold_0_5": {
+    "accuracy": 0.5223623853211009,
+    "precision_positive": 0.2076923076923077,
+    "recall_positive": 0.627906976744186,
+    "f1_positive": 0.31213872832369943,
+    "roc_auc": 0.5955281885514444,
+    "average_precision": 0.21586651314085187,
+    "confusion_matrix": [
+      [
+        722,
+        721
+      ],
+      [
+        112,
+        189
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.8657074340527577,
+        "recall": 0.5003465003465003,
+        "f1-score": 0.6341677646025472,
+        "support": 1443.0
+      },
+      "1": {
+        "precision": 0.2076923076923077,
+        "recall": 0.627906976744186,
+        "f1-score": 0.31213872832369943,
+        "support": 301.0
+      },
+      "accuracy": 0.5223623853211009,
+      "macro avg": {
+        "precision": 0.5366998708725327,
+        "recall": 0.5641267385453432,
+        "f1-score": 0.4731532464631233,
+        "support": 1744.0
+      },
+      "weighted avg": {
+        "precision": 0.7521394563953636,
+        "recall": 0.5223623853211008,
+        "f1-score": 0.5785882118961635,
+        "support": 1744.0
+      }
+    }
+  },
+  "test_oof_threshold": {
+    "accuracy": 0.40309633027522934,
+    "precision_positive": 0.20161290322580644,
+    "recall_positive": 0.8305647840531561,
+    "f1_positive": 0.3244646333549643,
+    "confusion_matrix": [
+      [
+        453,
+        990
+      ],
+      [
+        51,
+        250
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.8988095238095238,
+        "recall": 0.31392931392931395,
+        "f1-score": 0.46533127889060094,
+        "support": 1443.0
+      },
+      "1": {
+        "precision": 0.20161290322580644,
+        "recall": 0.8305647840531561,
+        "f1-score": 0.3244646333549643,
+        "support": 301.0
+      },
+      "accuracy": 0.40309633027522934,
+      "macro avg": {
+        "precision": 0.5502112135176651,
+        "recall": 0.572247048991235,
+        "f1-score": 0.3948979561227826,
+        "support": 1744.0
+      },
+      "weighted avg": {
+        "precision": 0.7784791437661185,
+        "recall": 0.40309633027522934,
+        "f1-score": 0.44101885899024157,
+        "support": 1744.0
+      }
+    }
+  },
+  "limitations": [
+    "This predicts self-reported/previous asthma diagnosis history, not current asthma or future disease.",
+    "PM2.5 and PM10 are not included in the supplied merged dataset or this model.",
+    "Predictive performance is weak and must not be used for clinical decisions.",
+    "NHANES survey design/weights are not incorporated in this predictive pipeline."
+  ]
+}
